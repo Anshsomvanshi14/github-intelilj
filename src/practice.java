@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class practice {
     public static void main(String[] args) {
 
-        int n = 6;
+        int n = 8;
         Scanner input = new Scanner(System.in);
         System.out.print("Enter the number of rows you want to print: ");
         n = input.nextInt();
